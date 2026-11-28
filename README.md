@@ -25,8 +25,8 @@ A business analysis project completed as part of the **Saiket Systems Business A
 | Task 1 | Understand the dataset | Done |
 | Task 2 | Data cleaning | Done |
 | Task 3 | Exploratory data analysis (EDA) |Done |
-| Task 4 | Customer segmentation visualization | In progress|
-| Task 5 | Advanced analysis | Not started |
+| Task 4 | Customer segmentation visualization | Done|
+| Task 5 | Advanced analysis | In progress |
 
 ## Key Findings So Far
 
