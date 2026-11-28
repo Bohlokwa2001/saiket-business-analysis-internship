@@ -55,29 +55,7 @@ A business analysis project completed as part of the **Saiket Systems Business A
 - Charts were built with both Matplotlib and Plotly (interactive).
 
 **Advanced analysis (Task 5)**
-- Churn falls as tenure rises: 47.0% for 0-12 months, 26.0% for 13-36 months and 12.0% for 37+ months.
-- Gender makes almost no difference to churn (female 26.9%, male 26.2%), but senior citizens churn far more (41.7% vs 23.6%).
-- Contract type has a very strong effect: month-to-month 42.7%, one year 11.3%, two year 2.8%.
-- Electronic check customers churn the most (45.3%), compared with 15.2% to 19.1% for other payment methods.
-- Month-to-month customers in their first year are the highest-risk group, with about 51.4% churning.
-
-## Recommendations
-
-- Focus retention efforts on new customers in their first 12 months, especially those on month-to-month contracts.
-- Encourage month-to-month customers to move to one- or two-year contracts.
-- Investigate why electronic check customers churn so often, and encourage automatic payment methods.
-- Look at the needs of senior customers, who leave at a higher rate.
-
-*These findings show associations, not proven causes, so further analysis would be needed to confirm what drives churn.*
-
-## Repository Structure
-
-- `Task1_Understand_Dataset.ipynb`: loading and exploring the dataset
-- `Task2_Data_Cleaning.ipynb`: cleaning the data and preparing it for analysis
-- `Task3_EDA.ipynb`: summary statistics, distributions and churn rate
-- `Task4_Customer_Segmentation.ipynb`: tenure segmentation with donut and clustered bar charts
-- `Task5_Advanced_Analysis.ipynb`: churn by tenure, demographics, contract and payment method
-
+- Churn falls as tenure rises:
 ## Author
 
 **Bohlokwa Letsoso**
